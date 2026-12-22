@@ -26,3 +26,30 @@ body[data-zone=dzieci].bd5-shared .intro{background:#fff1f5;border-color:#edc8d6
 .bd51-cert-mark{object-fit:contain;flex:0 0 44px;display:block}
 @media screen{.bd5-shared .ac-card-content h2{line-height:1.28}.bd5-shared .ac-card-content .btn{min-height:44px}.bd5-shared .ac-course-head .bd51-scope{margin-bottom:0}.bd5-feature:focus-visible,.pillar:focus-visible{outline:3px solid #a65e00;outline-offset:4px}.v4-home .trustline{line-height:1.5}}
 @media print{.bd51-cert-mark{width:44px;height:44px;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* Local refinements: overview pages only. Keep the existing identity and training UI. */
+@media screen {
+  .bd-academy-overview .ac-hero {padding-block:clamp(28px,4vw,48px)}
+  .bd-academy-overview .ac-hero h1 {font-size:clamp(2rem,4.2vw,3.55rem);line-height:1.10;max-width:19ch}
+  .bd-academy-overview .ac-hero-grid {gap:clamp(20px,3vw,42px)}
+  .bd-academy-overview .ac-hero svg {max-height:230px}
+  .bd-academy-overview .ac-small {margin-top:10px}
+  .bd-catalog-page .intro {padding:clamp(20px,3vw,30px);margin-bottom:0}
+  .bd-catalog-page .intro h1 {font-size:clamp(2rem,3.9vw,3.2rem);line-height:1.12;margin-block:12px}
+  .bd-catalog-page .bd-breadcrumb {display:flex;flex-wrap:wrap;align-items:center;gap:6px;position:static;background:none;color:inherit;padding:0;justify-content:flex-start;font-size:14px}
+  .bd-catalog-page .bd-catalog-shortcuts {display:flex;flex-wrap:wrap;gap:8px 18px;position:static;background:none;padding:0;justify-content:flex-start;margin-top:12px}
+  .bd-catalog-page .bd-catalog-shortcuts a {display:inline-flex;align-items:center;min-height:44px;color:#0a645d;text-decoration:underline;text-underline-offset:3px;font-size:14px;font-weight:650}
+  .bd-catalog-page .bd-search-note {font-size:14px;margin:6px 0 16px}
+  .bd-catalog-page #count {display:inline-block;margin:8px 0}
+  .v4-home .bd-school-feature {display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(20px,3vw,32px);border:1px solid #bdd4d0;border-left:4px solid #0a7269;border-radius:13px;background:#eaf4f1;color:#142c3a;text-decoration:none}
+  .v4-home .bd-school-feature h2 {margin:5px 0 8px;font-size:clamp(1.35rem,2.4vw,1.9rem);color:#142c3a}
+  .v4-home .bd-school-feature p {margin:0;color:#34535a;max-width:72ch}
+  .v4-home .bd-school-feature .eyebrow {color:#0a645d}
+  .v4-home .bd-school-action {font-weight:750;color:#0a645d;flex:0 0 auto;max-width:100%;text-decoration:underline;text-underline-offset:4px}
+  .v4-home .bd-school-feature:hover {border-color:#0a7269;background:#e1f0eb}
+  .v4-home .bd-school-feature:focus-visible {outline:3px solid #a65e00;outline-offset:3px}
+  @media(max-width:700px){
+    .bd-academy-overview .ac-hero svg{display:none}
+    .v4-home .bd-school-feature {align-items:flex-start;flex-direction:column;gap:16px}
+  }
+}
