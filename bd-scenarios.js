@@ -16,8 +16,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Liczba urządzeń, które przestały działać.",
-          "Inwentaryzacja sprzętu nie zastąpi meldunku o ludziach i warunkach.",
+          "Zebrać z sal wykaz niesprawnych urządzeń i ustalić kolejność przywracania zasilania.",
+          "Wciąż brakuje informacji o opiece nad grupami.",
           false
         ],
         [
@@ -37,8 +37,8 @@ window.BDScenarios={
           true
         ],
         [
-          "Przenieść laptop do innej sali i uznać łączność za przywróconą.",
-          "Zmiana miejsca nie potwierdza, że wiadomości dotrą.",
+          "Potwierdzić działanie routera i laptopa, a następnie zamknąć zgłoszenie dotyczące łączności.",
+          "Zasilanie urządzeń nie potwierdza dostępności usługi.",
           false
         ],
         [
@@ -47,8 +47,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Rozsyłać te same meldunki wszystkimi prywatnymi komunikatorami.",
-          "Powielanie niespójnych danych zwiększa ryzyko nieporozumień i naruszeń prywatności.",
+          "Przyjąć, że wystarczy wysyłka ze służbowego telefonu dyrektora, jeśli ma zasięg.",
+          "Zasięg nadawcy nie potwierdza odbioru.",
           false
         ]
       ]
@@ -68,13 +68,13 @@ window.BDScenarios={
           false
         ],
         [
-          "Wyznaczyć arbitralny limit 60 minut i wtedy zakończyć zajęcia.",
-          "Sam upływ czasu nie stanowi uniwersalnego progu prawnego.",
+          "Wyznaczyć koniec zajęć na najbliższą przerwę według prognozy naprawy.",
+          "Prognoza jest niepewna. Trzeba ocenić warunki i zaplanować opiekę.",
           false
         ],
         [
-          "Przekazać każdemu wychowawcy decyzję o zakończeniu opieki.",
-          "Rozproszone decyzje utrudniają odpowiedzialność i bezpieczne przekazanie dzieci.",
+          "Zebrać deklaracje odbioru i na tej podstawie ocenić możliwość dalszej pracy.",
+          "Dostępność rodziców nie rozstrzyga kwestii sanitarnych.",
           false
         ]
       ]
@@ -89,8 +89,8 @@ window.BDScenarios={
           true
         ],
         [
-          "Zapewnić uczniowi miejsce przy oknie i kontynuować zajęcia.",
-          "Nie rozwiązuje utraty funkcji, jakiej wymaga uczeń.",
+          "Przenieść ucznia do jasnej sali i uwzględnić go w meldunku o potrzebach.",
+          "Zmiana sali nie rozwiązuje problemu zasilania urządzenia.",
           false
         ],
         [
@@ -99,8 +99,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Przydzielić urządzenie innego ucznia bez konsultacji.",
-          "Sprzęt może być niedostosowany; nie należy improwizować w sprawie indywidualnych potrzeb.",
+          "Zlecić kontrolę urządzenia wraz z pozostałym sprzętem podczas najbliższego przeglądu.",
+          "Indywidualna potrzeba może wymagać pilnej reakcji.",
           false
         ]
       ]
@@ -125,8 +125,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Zarezerwować źródło do chwili otrzymania skarg od personelu.",
-          "Reaktywne działanie może zaniedbać wcześniej rozpoznane potrzeby.",
+          "Przyjąć kolejność zgłoszeń jako podstawę rozdziału rezerwy energii.",
+          "Kolejność zgłoszeń nie odzwierciedla pilności potrzeb ani warunków technicznych.",
           false
         ]
       ]
@@ -146,8 +146,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Lista wszystkich klas i nazwisk dzieci pozostających w budynku.",
-          "Tak szczegółowe dane nie są potrzebne w ogólnym komunikacie.",
+          "Podać liczbę grup i informację o zgłoszeniu usterki do dostawcy.",
+          "Nadal nie wiadomo, jak zorganizowano opiekę i gdzie szukać kolejnej informacji.",
           false
         ],
         [
@@ -193,8 +193,8 @@ window.BDScenarios={
           true
         ],
         [
-          "Wysłać wszystkie dzieci do domów na podstawie ogólnego komunikatu.",
-          "Komunikat nie gwarantuje bezpiecznego przekazania ani drogi.",
+          "Ogłosić godzinę zakończenia zajęć i poprosić rodziny o organizację powrotu.",
+          "Część rodzin nie może przyjechać. Potrzebny jest też plan opieki.",
           false
         ],
         [
@@ -224,8 +224,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Poczekać dokładnie godzinę bez kontroli.",
-          "Czas sam w sobie nie jest sprawdzeniem gotowości.",
+          "Oprzeć powrót na potwierdzeniu stabilnego zasilania przez operatora sieci.",
+          "Operator potwierdza zasilanie. Szkoła musi sprawdzić własne usługi.",
           false
         ],
         [
@@ -255,8 +255,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Pozostawić ocenę każdemu uczniowi indywidualnie.",
-          "Placówka musi organizować bezpieczne warunki.",
+          "Zebrać od nauczycieli informację o widoczności w salach i na tej podstawie wznowić zajęcia.",
+          "Ocena samych sal pomija bezpieczne przemieszczanie się.",
           false
         ]
       ]
@@ -271,18 +271,18 @@ window.BDScenarios={
           true
         ],
         [
-          "Wydać najpierw produkty, które najdłużej były poza chłodzeniem.",
-          "Nie można ustalać przydatności wyłącznie na podstawie kolejności.",
+          "Wydać posiłki według terminów przydatności na opakowaniach.",
+          "Termin nie rozstrzyga, czy zachowano właściwe warunki przechowywania.",
           false
         ],
         [
-          "Przyjąć, że wszystkie produkty są dobre do końca dnia.",
-          "Czas i warunki zależą od produktów oraz wymagań bezpieczeństwa żywności.",
+          "Przenieść zapasy do sprawnego urządzenia i uznać problem za rozwiązany.",
+          "Przeniesienie nie wyjaśnia wcześniejszych warunków przechowywania.",
           false
         ],
         [
-          "Zlecić dzieciom ocenę zapachu produktów.",
-          "Zapach nie jest wiarygodnym testem bezpieczeństwa.",
+          "Uzyskać od dostawcy potwierdzenie jakości produktów w chwili dostawy i wznowić wydawanie.",
+          "Problem wystąpił po dostawie.",
           false
         ]
       ]
@@ -297,8 +297,8 @@ window.BDScenarios={
           true
         ],
         [
-          "Uznać krótszy komunikat za aktualny.",
-          "Długość nie potwierdza wersji.",
+          "Zastosować polecenie osoby z najdłuższym stażem.",
+          "Staż nie przesądza o aktualności polecenia.",
           false
         ],
         [
@@ -307,8 +307,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Wysłać oba komunikaty z prośbą o samodzielny wybór.",
-          "Rozproszone interpretacje utrudniają koordynację.",
+          "Rozesłać aktualizację tylko osobom, które zgłosiły sprzeczność.",
+          "Pozostali mogą nadal realizować poprzednią decyzję.",
           false
         ]
       ]
@@ -380,8 +380,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Listę osób, które zgłaszały problem, jako główną przyczynę awarii.",
-          "Skupienie na osobach zamiast procesie może ukryć przyczynę organizacyjną.",
+          "Zalecić aktualizację listy kontaktów przy kolejnym corocznym przeglądzie.",
+          "Brakuje ustalenia przyczyny opóźnień i oceny skuteczności zmiany.",
           false
         ],
         [
@@ -434,8 +434,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Udostępnić zrzut ekranu z listą uczniów i statusem odbioru.",
-          "Ogólny komunikat nie wymaga publikowania danych dzieci.",
+          "Opublikować informację w nowym kanale i uznać, że dotrze do rodzin.",
+          "Rodzice mogą nie wiedzieć o zmianie kanału.",
           false
         ],
         [
@@ -465,8 +465,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Wysłać zapytanie do wszystkich rodziców z grupy.",
-          "To nie jest właściwy sposób potwierdzania uprawnienia konkretnej osoby.",
+          "Poprosić wychowawcę o potwierdzenie, że krewny bywał wcześniej w szkole.",
+          "Znajomość osoby nie dowodzi aktualnego uprawnienia.",
           false
         ]
       ]
@@ -481,13 +481,13 @@ window.BDScenarios={
           true
         ],
         [
-          "Wydać dziecko osobie, która przyjechała pierwsza.",
-          "Kolejność nie potwierdza uprawnienia.",
+          "Oprzeć się na ostatnim wpisie z poprzedniego odbioru i poprosić o podpis.",
+          "Poprzedni odbiór nie wyjaśnia aktualnej sprzeczności.",
           false
         ],
         [
-          "Pozostawić rozstrzygnięcie wyłącznie dziecku.",
-          "Przenosi odpowiedzialność dorosłych na dziecko.",
+          "Uznać za rozstrzygającą wiadomość pokazaną na telefonie przez jedną ze stron.",
+          "Nie potwierdzono jej pochodzenia i aktualności.",
           false
         ],
         [
@@ -512,8 +512,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Kontynuować bez sprawdzenia, aby nie spowalniać kolejki.",
-          "Szybkość nie może zastępować rozliczenia stanu dzieci.",
+          "Ponownie policzyć dzieci w sali i zamknąć sprawę, jeśli wynik się powtórzy.",
+          "Powtórne liczenie nie uzgadnia dokumentacji z faktyczną opieką.",
           false
         ],
         [
@@ -533,8 +533,8 @@ window.BDScenarios={
           true
         ],
         [
-          "Przekazać wszystkie grupy jednemu pracownikowi bez sprawdzania możliwości opieki.",
-          "Obsada musi odpowiadać rzeczywistym potrzebom i warunkom.",
+          "Połączyć grupy na podstawie liczby pozostałych dzieci.",
+          "Trzeba też uwzględnić potrzeby dzieci, warunki i obsadę.",
           false
         ],
         [
@@ -585,8 +585,8 @@ window.BDScenarios={
           true
         ],
         [
-          "Wykonać zdjęcie dokumentu każdej odbierającej osoby na prywatnym telefonie.",
-          "To nadmiarowe i ryzykowne rozwiązanie, bez wskazanej potrzeby i podstawy.",
+          "Zebrać w oddzielnym zeszycie pełne dane z dokumentów każdej osoby na wypadek reklamacji.",
+          "Zakres danych wymaga uzasadnienia. Nadmiar informacji nie potwierdza przekazania.",
           false
         ],
         [
@@ -647,8 +647,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Zrobić zdjęcie całej listy i rozesłać wszystkim rodzicom.",
-          "Niepotrzebnie ujawnia dane i nie rozwiązuje problemu.",
+          "Przepisać wykaz, przenosząc nieczytelny wpis do sprawdzenia po zakończeniu odbioru.",
+          "Niejasność dotyczy bieżącej opieki i wymaga wyjaśnienia teraz.",
           false
         ]
       ]
@@ -689,18 +689,18 @@ window.BDScenarios={
           true
         ],
         [
-          "Powtórzyć identyczną wiadomość wielkimi literami.",
-          "Nie usuwa bariery językowej.",
+          "Przesłać ponownie instrukcję w formacie PDF z wyróżnionym miejscem odbioru.",
+          "Format pliku nie usuwa bariery językowej.",
           false
         ],
         [
-          "Poprosić dziecko o publiczne tłumaczenie danych innych rodzin.",
-          "Naraża prywatność i przenosi zadanie dorosłych na dziecko.",
+          "Wysłać przetłumaczoną nazwę miejsca i zamknąć zgłoszenie po dostarczeniu SMS-a.",
+          "Dostarczenie wiadomości nie potwierdza zrozumienia zasad.",
           false
         ],
         [
-          "Zrezygnować z kontaktu z tą rodziną do końca odbioru.",
-          "Nie rozwiązuje potrzeby organizacyjnej rodziny.",
+          "Poprosić przedstawiciela klasy o przetłumaczenie ogłoszenia w wolnej chwili.",
+          "Brakuje pewności, że rodzic otrzyma i zrozumie informację na czas.",
           false
         ]
       ]
@@ -720,8 +720,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Zostawić dokumentację w ogólnodostępnym miejscu bez meldunku.",
-          "Ryzyko utraty kontroli i naruszenia danych.",
+          "Przekazać rejestr i uznać, że zawiera wszystkie sprawy oczekujące na wyjaśnienie.",
+          "Trzeba też omówić otwarte sprawy.",
           false
         ],
         [
@@ -772,8 +772,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Natychmiast usunąć wszystkie zapisy bez sprawdzenia zasad ich przechowywania.",
-          "Postępowanie z dokumentacją zależy od celu, podstawy i lokalnych zasad.",
+          "Przekazać dokumenty do przechowania po sprawdzeniu podpisów na ostatniej stronie.",
+          "Trzeba rozliczyć wszystkie przekazania.",
           false
         ],
         [
@@ -831,8 +831,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Poprosić uczniów o przesłanie zdjęć zdarzenia do dyrekcji.",
-          "Dokumentowanie nie ma pierwszeństwa przed bezpieczeństwem.",
+          "Najpierw sporządzić szczegółowy opis dla dyrekcji i poczekać na potwierdzenie odbioru.",
+          "Pilne działania ochronne nie mogą czekać na zakończenie dokumentowania.",
           false
         ]
       ]
@@ -857,8 +857,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Przyjąć średnią z zaleceń obu komunikatów.",
-          "Sprzecznych instrukcji nie można uśredniać.",
+          "Zastosować komunikat przekazany bezpośrednio przez pracownika sąsiedniej placówki.",
+          "Sposób przekazania nie przesądza o obszarze obowiązywania.",
           false
         ]
       ]
@@ -935,8 +935,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Poczekać, aż dziecko samodzielnie naśladuje innych.",
-          "Brak potwierdzenia zrozumienia może zwiększać ryzyko.",
+          "Zapytać klasę, czy polecenie jest jasne, i przyjąć odpowiedź większości.",
+          "Zbiorcza odpowiedź nie potwierdza zrozumienia przez konkretne dziecko.",
           false
         ]
       ]
@@ -987,8 +987,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Przekazać wszystkie niezweryfikowane hipotezy z odprawy personelu.",
-          "Może wywołać dezorientację i nieuzasadnione oczekiwania.",
+          "Podać najwcześniejszy roboczy termin z odprawy z dopiskiem, że może ulec zmianie.",
+          "Roboczy termin może zostać odebrany jako wiążąca prognoza.",
           false
         ]
       ]
@@ -1003,8 +1003,8 @@ window.BDScenarios={
           true
         ],
         [
-          "Przekazać jedynie telefon służbowy i hasła stosowane w zespole.",
-          "Sprzęt nie zastępuje meldunku, a udostępnianie poświadczeń może być niewłaściwe.",
+          "Przekazać telefon służbowy i ostatni komunikat do personelu.",
+          "Następca powinien znać także brakujące potwierdzenia i dalsze zadania.",
           false
         ],
         [
@@ -1039,8 +1039,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Przekazać dalej bez sprawdzenia, żeby uprzedzić konkurencyjne informacje.",
-          "Może utrwalić błąd.",
+          "Poprosić kilku nauczycieli o sprawdzenie, czy widzą identyczną treść na stronie.",
+          "To potwierdzi widoczność wpisu, lecz nie decyzję.",
           false
         ]
       ]
@@ -1081,18 +1081,18 @@ window.BDScenarios={
           true
         ],
         [
-          "Podać imiona dzieci, ponieważ media pytają w interesie publicznym.",
-          "Nie wynika z tego potrzeba ujawnienia danych konkretnych osób.",
+          "Potwierdzić dziennikarzowi jedynie fakt obecności wskazanego dziecka.",
+          "Już samo potwierdzenie ujawnia informację o dziecku.",
           false
         ],
         [
-          "Odpowiedzieć na podstawie własnych domysłów.",
-          "Niepotwierdzony przekaz może wprowadzić w błąd.",
+          "Powtórzyć mediom ostatni meldunek wewnętrzny po usunięciu nazwisk.",
+          "Szczegóły mogą pozwalać na identyfikację.",
           false
         ],
         [
-          "Przesłać pełen rejestr opieki bez uzgodnienia.",
-          "Naraża dane i nie zapewnia rzetelnej komunikacji.",
+          "Odpowiedzieć z prywatnego telefonu na podstawie informacji od opiekuna grupy.",
+          "Znajomość sytuacji nie daje automatycznie uprawnienia do jej przekazania.",
           false
         ]
       ]
@@ -1112,13 +1112,13 @@ window.BDScenarios={
           false
         ],
         [
-          "Przeczytać wszystkie dramatyczne komentarze z sieci.",
-          "Może zwiększyć niepokój bez wartości informacyjnej.",
+          "Odczytać wpisy z grupy po kolei i poprosić klasę o ocenę ich wiarygodności.",
+          "Powtarzanie pogłosek może nasilić niepokój.",
           false
         ],
         [
-          "Zakazać pytań do końca dnia.",
-          "Utrudnia rozpoznanie potrzeb dzieci.",
+          "Odłożyć rozmowę do następnej godziny wychowawczej, aby zebrać pełną dokumentację.",
+          "Uczniowie potrzebują spokojnego wsparcia już teraz.",
           false
         ]
       ]
@@ -1197,8 +1197,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Czekać na osobistą zgodę rodziców na przemieszczenie dzieci.",
-          "Opieka podczas alarmu nie zależy od zebrania zgód na bieżącą reakcję.",
+          "Zaczekać na drugi komunikat przed rozpoczęciem uzgodnionych działań.",
+          "Alarm został już potwierdzony i dotyczy placówki.",
           false
         ]
       ]
@@ -1244,8 +1244,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Pozwolić dzieciom szukać przejścia samodzielnie.",
-          "Utrata opieki i kontroli nad grupą utrudnia bezpieczne działanie.",
+          "Przyjąć kierunek marszu innej klasy jako potwierdzenie bezpieczeństwa trasy.",
+          "Warunki na trasie mogą się zmienić.",
           false
         ],
         [
@@ -1270,8 +1270,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Otworzyć okna, aby sprawdzić, czy zagrożenie już minęło.",
-          "To sprzeczne z przyjętym w scenariuszu oficjalnym zaleceniem.",
+          "Zastosować instrukcję z poprzedniego zdarzenia w sąsiedniej gminie.",
+          "Poprzedni komunikat mógł dotyczyć innej substancji lub warunków.",
           false
         ],
         [
@@ -1317,8 +1317,8 @@ window.BDScenarios={
           true
         ],
         [
-          "Wysłać pojedynczych uczniów, by odszukali brakującą osobę.",
-          "Przenosi ryzyko na dzieci i osłabia opiekę.",
+          "Sprawdzić sumę obecnych ze wszystkich klas i zamknąć sprawę, jeśli wynik się zgadza.",
+          "Zgodna suma nie zastąpi imiennego sprawdzenia.",
           false
         ],
         [
@@ -1353,8 +1353,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Wznowić lekcje, jeśli pierwotny alarm był jedynym przewidzianym w planie.",
-          "Brak scenariusza w dokumencie nie usuwa rzeczywistego zagrożenia.",
+          "Uznać, że meldunek techniczny z początku alarmu nadal wystarcza do oceny miejsca.",
+          "Nowe zagrożenie wymaga ponownej oceny sytuacji.",
           false
         ]
       ]
@@ -1431,8 +1431,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Poprosić uczniów o samodzielne wybranie opiekunów.",
-          "Nie zapewnia uzgodnionego sposobu działania.",
+          "Oprzeć przydział opiekunów na porannym grafiku bez potwierdzania zmian.",
+          "Grafik nie uwzględnia nieobecnej osoby.",
           false
         ]
       ]
@@ -1478,13 +1478,13 @@ window.BDScenarios={
           false
         ],
         [
-          "Wyznaczyć dziecku trudniejsze zadanie, aby przełamało strach.",
-          "Może nasilić niepokój.",
+          "Zaproponować dziecku dokończenie ćwiczenia w innej grupie w tym samym tempie.",
+          "Sama zmiana grupy może pozostawić źródło stresu.",
           false
         ],
         [
-          "Odesłać dziecko samo do pustej sali.",
-          "Nie zapewnia opieki ani wsparcia.",
+          "Ograniczyć rolę dziecka do obserwacji w tym samym miejscu do końca ćwiczenia.",
+          "Dziecko nie jest w stanie kontynuować. Trzeba zapewnić opiekę i możliwość przerwania udziału.",
           false
         ]
       ]
@@ -1509,8 +1509,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Ocenić wagę komunikatu jedynie po jego długości.",
-          "Długość nie określa rodzaju polecenia.",
+          "Uzgodnić interpretację w drodze głosowania kierowników zespołów.",
+          "Głosowanie nie ustala znaczenia polecenia.",
           false
         ]
       ]
@@ -1556,8 +1556,8 @@ window.BDScenarios={
           false
         ],
         [
-          "Wprowadzenie jednego sposobu przemieszczania przy wszystkich alarmach.",
-          "Różne zagrożenia mogą wymagać przeciwstawnych reakcji.",
+          "Wprowadzić wspólną kartę potwierdzenia zapoznania się z procedurami i sprawdzić podpisy.",
+          "Podpis nie dowodzi, że personel potrafi dobrać reakcję do zagrożenia.",
           false
         ],
         [
