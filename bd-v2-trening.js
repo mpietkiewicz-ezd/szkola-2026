@@ -1,1 +1,35 @@
-document.addEventListener("DOMContentLoaded",()=>{const data=JSON.parse(document.getElementById("scenarios").textContent),$=id=>document.getElementById(id);let i=0,history=[],order=[],report="";function render(){const [q,...a]=data[i];order=[0,1,2];for(let j=2;j>0;j--){let k=Math.floor(Math.random()*(j+1));[order[j],order[k]]=[order[k],order[j]]}BD.text("step","Sytuacja "+(i+1)+" z "+data.length);$("fill").style.width=100*(i+1)/data.length+"%";BD.text("question",q);$("opts").replaceChildren();const l=document.createElement("legend");l.textContent="Wybierz decyzję";$("opts").append(l);order.forEach(k=>{const label=document.createElement("label"),inp=document.createElement("input");label.className="option";inp.type="radio";inp.name="decision";inp.value=k;inp.required=true;label.append(inp,document.createTextNode(a[k]));$("opts").append(label)});$("choices").hidden=false;$("feedback").hidden=true;$("next").hidden=true;$("finish").hidden=true;$("question").focus()}$("choices").onsubmit=e=>{e.preventDefault();const checked=$("opts").querySelector("input:checked");if(!checked)return;const k=Number(checked.value),q=data[i];history.push({q:q[0],choice:q[k+1],correct:k===0,ex:q[4]});BD.text("feedback",(k===0?"Właściwy priorytet. ":"Rozważ inną decyzję. ")+q[4]);$("choices").hidden=true;$("feedback").hidden=false;$("next").hidden=false;$("next").textContent=i===data.length-1?"Zakończ trening":"Kolejna sytuacja";$("next").focus()};$("next").onclick=()=>{i++;if(i<data.length){render();return}$("question").textContent="Podsumowanie";$("feedback").hidden=true;$("next").hidden=true;report=[document.title,"Właściwe priorytety: "+history.filter(x=>x.correct).length+"/"+data.length,"Wynik edukacyjny, nie ocena bezpieczeństwa placówki.",...history.map((h,j)=>(j+1)+". "+h.q+"\nWybrano: "+h.choice+"\n"+(h.correct?"Właściwy priorytet":"Do omówienia")+": "+h.ex),"Do omówienia z zespołem: które ustalenia lokalne są niezbędne? Co sprawdzić w kolejnym ćwiczeniu?"].join("\n\n");BD.text("summary",report);$("finish").hidden=false;$("summary").focus()};$("export").onclick=()=>BD.download("raport-treningu.txt",report);$("restart").onclick=()=>{i=0;history=[];render()};render()});
+document.addEventListener('DOMContentLoaded',()=>{
+  const $=id=>document.getElementById(id);
+  const bank=BDScenarios[$('scenarios').textContent.trim()];
+  let data=BDSession(bank),slots=BDSlots(data.length);
+  let i=0,history=[],report='',answered=false;
+  function render(){
+    answered=false;const s=data[i];
+    BD.text('step','Sytuacja '+(i+1)+' z '+data.length);
+    $('fill').style.width=100*(i+1)/data.length+'%';
+    BD.text('question',s.q);$('opts').replaceChildren();
+    const l=document.createElement('legend');l.textContent='Wybierz najlepszą decyzję';$('opts').append(l);
+    BDOrder(s.a.map((a,k)=>k),k=>s.a[k][2],slots[i]).forEach(k=>{
+      const label=document.createElement('label'),inp=document.createElement('input');
+      label.className='option';inp.type='radio';inp.name='decision';inp.value=k;inp.required=true;
+      label.append(inp,document.createTextNode(s.a[k][0]));$('opts').append(label);
+    });
+    $('choices').hidden=false;$('feedback').hidden=true;$('next').hidden=true;$('finish').hidden=true;$('question').focus();
+  }
+  $('choices').onsubmit=e=>{
+    e.preventDefault();const checked=$('opts').querySelector('input:checked');if(!checked||answered)return;
+    const s=data[i],a=s.a[Number(checked.value)];if(!a)return;answered=true;
+    const ex=BDExplain(s,a);history.push({q:s.q,choice:a[0],correct:a[2],ex});
+    BD.text('feedback',ex);$('choices').hidden=true;$('feedback').hidden=false;$('next').hidden=false;
+    $('next').textContent=i===data.length-1?'Zakończ trening':'Kolejna sytuacja';$('next').focus();
+  };
+  $('next').onclick=()=>{
+    if(!answered||i>=data.length)return;answered=false;i++;
+    if(i<data.length){render();return}
+    $('question').textContent='Podsumowanie';$('feedback').hidden=true;$('next').hidden=true;
+    report=[document.title,'Właściwe priorytety: '+history.filter(x=>x.correct).length+'/'+data.length,'Wynik edukacyjny, nie ocena bezpieczeństwa placówki.',...history.map((h,j)=>(j+1)+'. '+h.q+'\nWybrano: '+h.choice+'\n'+h.ex),'Do omówienia z zespołem: czego zabrakło? Kto odpowiada za zmianę i jak sprawdzimy ją w kolejnym ćwiczeniu?'].join('\n\n');
+    BD.text('summary',report);$('finish').hidden=false;$('summary').focus();
+  };
+  $('export').onclick=()=>BD.download('raport-treningu.txt',report);
+  $('restart').onclick=()=>{i=0;history=[];report='';data=BDSession(bank);slots=BDSlots(data.length);render()};render();
+});
