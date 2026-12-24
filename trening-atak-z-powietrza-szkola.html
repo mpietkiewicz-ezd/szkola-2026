@@ -470,7 +470,7 @@ body .audience-hub .audience-card strong{display:inline-flex;color:#aff3da;font-
 <div class="spec"><span class="spec-icon">⌂</span><div><b>2 typy placówek</b><span>szkoła albo przedszkole</span></div></div>
 <div class="spec"><span class="spec-icon">◇</span><div><b>Zmienność sytuacji</b><span>różne utrudnienia w ćwiczeniu</span></div></div>
 <div class="spec"><span class="spec-icon">▱</span><div><b>5 układów budynku</b><span>różne kondygnacje i rozmieszczenie</span></div></div>
-<div class="spec"><span class="spec-icon">⚙</span><div><b>Własne dane</b><span>liczba dzieci, miejsca i nazwy grup</span></div></div>
+<div class="spec"><span class="spec-icon">⚙</span><div><b>Modelowe dane</b><span>fikcyjne liczby, oznaczenia miejsc i grup</span></div></div>
 </div>
 </div>
 <section aria-labelledby="kids-game-title" class="kids-promo">
@@ -487,7 +487,7 @@ body .audience-hub .audience-card strong{display:inline-flex;color:#aff3da;font-
 <section aria-labelledby="family-promo-title" class="family-promo">
 <div class="family-copy"><div class="family-kicker">NOWOŚĆ · DLA RODZICÓW I DZIECI · 15 MINUT</div>
 <h2 id="family-promo-title">Generator <span>rodzinnego planu bezpieczeństwa</span></h2>
-<p>Ustalcie wspólnie, jak się skontaktować w kryzysie, gdzie się spotkać i jak przygotować podstawowe wyposażenie. Wypełnijcie plan, wydrukujcie go i przejdźcie krótki trening decyzji. Niezależny materiał edukacyjny, przydatny również w kontekście treningów rodzinnych zapowiedzianych na 17 października.</p>
+<p>Ustalcie wspólnie, jak się skontaktować w kryzysie, gdzie się spotkać i jak przygotować podstawowe wyposażenie. Wypełnijcie plan, wydrukujcie go i przejdźcie krótki trening decyzji. Niezależny materiał edukacyjny do wspólnego ćwiczenia w dowolnym terminie.</p>
 <div class="family-actions"><a href="generator-rodzinnego-planu-bezpieczenstwa.html">Stwórz rodzinny plan →</a><small>Bezpłatnie · bez logowania · bez przesyłania danych</small></div></div>
 <div aria-hidden="true" class="family-decor"><b>⌂ ✓</b><span>PLAN · RODZINA · TRENING</span></div>
 </section>
@@ -556,7 +556,7 @@ body .audience-hub .audience-card strong{display:inline-flex;color:#aff3da;font-
 <div class="compact-field"><label>2. Wybrane miejsce</label><div class="selected-place" id="assignZoneLabel">Nie wybrano miejsca</div><div class="place-hint" id="placeHint"></div></div>
 <div class="compact-field count-field"><label for="assignCount">3. Liczba dzieci</label><div class="count-row"><input class="textinput" id="assignCount" min="1" type="number" value="1"/><button class="btn alt planner-assign" id="assignBtn">Przypisz</button></div><div class="footnote" id="adultHint"></div></div>
 </div>
-<details class="planner-more"><summary>Sprawdź warunki miejsca / zmień nazwy</summary><div class="room-criteria" id="roomCriteria"></div><div class="basement-confirm hidden" id="basementConfirm"><label><input id="basementConfirmInput" type="checkbox"/> <span>Potwierdzam w tym ćwiczeniu, że to konkretne miejsce w piwnicy zostało sprawdzone: brak widocznych uszkodzeń, drożne wejście i wyjście, sprawna wentylacja oraz brak instalacji gazowej, paliw, butli gazowych i materiałów łatwopalnych.</span></label></div><div class="rename-grid"><div class="group-edit simple-edit"><label for="groupNameInput">Nazwa grupy</label><div class="row"><input class="textinput" id="groupNameInput" maxlength="60" placeholder="np. 6A"/><button class="btn ghost small" id="saveGroupName" type="button">Zapisz</button></div></div><div class="simple-edit location-edit"><label for="zoneNameInput">Nazwa miejsca</label><div class="row"><input class="textinput" id="zoneNameInput" maxlength="70" placeholder="np. korytarz przy sekretariacie"/><button class="btn ghost small" id="saveZoneName" type="button">Zapisz</button></div></div></div></details>
+<details class="planner-more"><summary>Sprawdź warunki miejsca / zmień nazwy</summary><div class="room-criteria" id="roomCriteria"></div><div class="basement-confirm hidden" id="basementConfirm"><label><input id="basementConfirmInput" type="checkbox"/> <span>Potwierdzam w tym ćwiczeniu, że to konkretne miejsce w piwnicy zostało sprawdzone: brak widocznych uszkodzeń, drożne wejście i wyjście, sprawna wentylacja oraz brak instalacji gazowej, paliw, butli gazowych i materiałów łatwopalnych.</span></label></div><p class="footnote">Korzystaj wyłącznie z modelowych nazw i liczebności. Nie wpisuj nazwisk, nazw szkoły, adresu ani informacji o rzeczywistych zabezpieczeniach.</p><div class="rename-grid"><div class="group-edit simple-edit"><label for="groupNameInput">Fikcyjne oznaczenie grupy</label><div class="row"><input class="textinput" id="groupNameInput" maxlength="60" placeholder="np. 6A"/><button class="btn ghost small" id="saveGroupName" type="button">Zapisz</button></div></div><div class="simple-edit location-edit"><label for="zoneNameInput">Fikcyjne oznaczenie miejsca</label><div class="row"><input class="textinput" id="zoneNameInput" maxlength="70" placeholder="np. korytarz przy sekretariacie"/><button class="btn ghost small" id="saveZoneName" type="button">Zapisz</button></div></div></div></details>
 <div class="allocation-preview"><div class="spread"><strong>Plan rozmieszczenia</strong><span class="chip" id="allocationCount">0 wpisów</span></div><div class="allocation-list" id="allocationPreview"></div></div>
 <div class="row planner-actions"><button class="btn ghost small" id="undoBtn">Cofnij</button><button class="btn ghost small" id="resetPlanBtn">Wyczyść plan</button></div>
 <div aria-live="polite" class="plan-status" id="planStatus">Wybierz grupę i miejsce.</div>
@@ -1518,7 +1518,7 @@ function renderProfileVisual(profile){
  box.append(stack);
  const legend=el('div',{class:'school-legend'});
  legend.innerHTML='<span><i class="g"></i>miejsce bardziej osłonięte</span><span><i class="w"></i>miejsce pośrednie</span><span><i class="b"></i>miejsce bardziej narażone</span><span><i class="x"></i>kondygnacja niedostępna</span>';
- box.append(legend,el('div',{class:'visual-note'},'Grafika jest poglądowa. W etapie rozmieszczenia wpisujesz własne nazwy sal, korytarzy i innych miejsc w swojej placówce.'));
+ box.append(legend,el('div',{class:'visual-note'},'Grafika jest poglądowa. W etapie rozmieszczenia używasz fikcyjnych oznaczeń sal, korytarzy i grup (np. Sala A, Grupa 1). Nie wpisuj rzeczywistych danych placówki ani opisów zabezpieczeń.'));
 }
 
 function placePriority(z){

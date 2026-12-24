@@ -32,3 +32,44 @@
 @media print{body.bd-sheet>*:not(#lesson-print-area){display:none!important}body.bd-sheet #lesson-print-area{display:block!important;background:white;color:black;font:13pt/1.5 sans-serif}#lesson-print-area div{height:7cm;border:1px solid #777}}
 
 .lesson-card[hidden]{display:none!important}.lesson-card button{margin:4px 2px}.bd-practical button{min-height:44px}.bd-practical h3{line-height:1.35}
+
+#mission-options{grid-template-columns:repeat(2,minmax(0,1fr))}
+#mission-options button{min-height:80px;opacity:1}
+#mission-feedback:not(:empty){border-left:4px solid #08786d;padding:1rem;background:white;color:#102f40}
+#lesson-view .bd-present{background:linear-gradient(to right,#08786d var(--stage),#d4e5e3 var(--stage)) top/100% 8px no-repeat,#f0faf7;border-top:0;padding:clamp(22px,4vw,58px)}
+#lesson-view-title{font-size:clamp(1.7rem,3.8vw,3rem);color:#103044;line-height:1.13}
+#lesson-view-count{font-weight:bold;color:#08665d}
+#mission-play{scroll-margin:6rem}
+@media(max-width:680px){#mission-options{grid-template-columns:1fr}#mission-options button{min-height:52px}}
+
+/* Strefa dzieci: czytelny wybór misji, bez presji czasu */
+#misje{--mission:#8e3156}
+.bd-mission-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.bd-mission-head h2{margin-bottom:6px}.bd-mission-head p{margin-top:0}
+.bd-mission-pill{background:#fcebf1;color:#74304d;border-radius:20px;padding:8px 13px;font-size:.88rem;font-weight:650}
+.bd-mission-choose{border:0;padding:0;margin:16px 0;min-width:0}.bd-mission-choose legend{font-weight:700;margin-bottom:12px}
+.bd-mission-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.bd-mission-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:16px;min-height:144px;border-radius:18px;border:2px solid #d5dfe6;background:#fff;cursor:pointer;line-height:1.35}
+.bd-mission-card strong{font-size:1.12rem;color:#152f46}.bd-mission-card span:not(.bd-card-emoji){font-size:.92rem;color:#435568}.bd-card-emoji{font-size:2.5rem;line-height:1.05;padding-right:24px}
+.bd-mission-card input{position:absolute;top:15px;right:13px;width:21px;height:21px;accent-color:var(--mission)}
+.bd-mission-card:has(input:checked){background:#fff0f5;border-color:var(--mission);box-shadow:0 2px 0 #8e3156}
+.bd-mission-card:has(input:focus-visible){outline:3px solid #a34904;outline-offset:3px}
+#misje .bd-mission-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}
+#mission-start{width:100%;min-height:52px;background:#8e3156;color:#fff;border:2px solid #8e3156;border-radius:12px;font-size:1.13rem}
+.bd-mission-safety,.bd-mission-tip{color:#405363;font-size:.94rem}
+#mission-play{background:#fff;border-top:4px solid #8e3156}
+.bd-mission-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.bd-mission-top>div{flex:1;min-width:155px}#mission-count{font-weight:700;margin:0 0 7px}#mission-progress{width:100%;height:13px;accent-color:#8e3156}
+#misje .bd-mission-stop{background:#fff;color:#5d3450;border:1px solid #9a7187;border-radius:9px;font-size:.9rem;min-height:44px}
+.bd-mission-scene{display:grid;grid-template-columns:100px minmax(0,1fr);gap:18px;align-items:center;background:#e8f4ff;border-radius:16px;padding:clamp(16px,3vw,24px)}
+.bd-mission-scene[data-kind=bag]{background:#fff4d8}.bd-mission-scene[data-kind=sms]{background:#eee9fc}.bd-mission-scene[data-kind=home]{background:#e2f5e9}
+#mission-icon{display:grid;place-items:center;min-height:90px;border-radius:20px;background:#ffffffb8;font-size:4rem}
+#mission-theme{color:#3a5369;font-size:.86rem;font-weight:700}#mission-q{font-size:clamp(1.18rem,2.4vw,1.66rem);margin:.35rem 0 0;color:#142d40;line-height:1.35}
+#mission-options button{border:2px solid #8b9fac;border-radius:12px;color:#142f43;min-height:72px}
+#mission-options button.bd-correct{border:3px solid #00745a;background:#e3f7ed}
+#mission-options button.bd-chosen:not(.bd-correct){border:3px dashed #9b6532;background:#fff3dd}
+#mission-options button:disabled{opacity:1;cursor:default}
+#mission-feedback[data-result=review]{border-left-color:#9b6532;background:#fff7e8}
+#mission-next{width:100%;min-height:48px}
+@media(max-width:850px){.bd-mission-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.bd-mission-card{min-height:135px;padding:12px}.bd-mission-card strong{font-size:1rem}.bd-card-emoji{font-size:2rem}#misje .bd-mission-controls{grid-template-columns:1fr}.bd-mission-scene{grid-template-columns:1fr;gap:9px}#mission-icon{min-height:68px;font-size:3rem;justify-self:start;width:75px}.bd-mission-scene{padding:14px}}

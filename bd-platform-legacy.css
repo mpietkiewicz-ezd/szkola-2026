@@ -179,3 +179,30 @@
   @media(prefers-reduced-motion:reduce) {.bd-rev :is(a,button) {transition:none!important}}
 }
 @media print {.bd-platform-header,.bd-module-bar,.bd-rev-skip {display:none!important}}
+
+/* 24.12: jasna plansza sześciu treningów dziecięcych; bez zmian pytań i punktacji. */
+@media screen {
+ body.bd-rev-quiz{--ink:#172e42;--muted:#41596b;--panel:#fff;--line:#c8d8df;background:#f4f8fa;color:var(--ink)}
+ body.bd-rev-quiz main{color:var(--ink)}
+ .bd-rev-quiz .hero{background:#e8f4f4;color:#142f42}
+ .bd-rev-quiz .hero-art{background:#fff;color:#155d66;border-color:#1b7178;box-shadow:none}
+ .bd-rev-quiz .hero .lead,.bd-rev-quiz .pill,.bd-rev-quiz .tile p,.bd-rev-quiz .articlebox p,.bd-rev-quiz .notice,.bd-rev-quiz .muted,.bd-rev-quiz .game-top{color:#41596b}
+ .bd-rev-quiz .eyebrow,.bd-rev-quiz .crumb a,.bd-rev-quiz main a{color:#075d56}
+ .bd-rev-quiz .notice,.bd-rev-quiz .teacher,.bd-rev-quiz .bd-faq details,.bd-rev-quiz .seo-insight{background:#eaf5f2;color:#19364a;border-color:#c1d9d4}
+ .bd-rev-quiz .game{background:#fff;border:1px solid #b9d1d6}
+ .bd-rev-quiz .game::before,.bd-rev-quiz .bar>div{background:#0b7569}
+ .bd-rev-quiz .bar{background:#d9e8e9}
+ .bd-rev-quiz .scene{color:#19364a;background:#e8f4f4;border-left-color:#0b7569;font-size:1.13rem}
+ .bd-rev-quiz .choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .bd-rev-quiz .choice{background:#fff;color:#172e42;border:2px solid #8b9fac;min-height:74px}
+ .bd-rev-quiz .choice:hover:not(:disabled){background:#e6f4f0;border-color:#0b7569}
+ .bd-rev-quiz .choice:disabled{opacity:1}
+ .bd-rev-quiz .choice.correct{background:#dcf4e8;color:#173c31;border:3px solid #08795b}
+ .bd-rev-quiz .choice.wrong{background:#fff2de;color:#523715;border:3px dashed #996129}
+ .bd-rev-quiz .feedback,.bd-rev-quiz .feedback.good{color:#163d34;background:#e6f4ed;border-color:#3a856b}
+ .bd-rev-quiz .feedback.bad{color:#553916;background:#fff2de;border-color:#996129}
+ .bd-rev-quiz .game .btn{min-height:48px;color:#fff;background:#086b60}
+ .bd-rev-quiz .linkcard{color:#075d56;background:#fff}
+ .bd-rev-quiz .game :focus-visible{outline:3px solid #a34904;outline-offset:3px}
+ @media(max-width:680px){.bd-rev-quiz .choices{grid-template-columns:1fr}.bd-rev-quiz .choice{min-height:56px}}
+}
